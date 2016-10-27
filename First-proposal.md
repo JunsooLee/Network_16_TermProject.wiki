@@ -32,8 +32,8 @@
 
 ### 8. Roles of members
  * 김하연 : GUI format in game room & presentation
- * 박두상 : GUI format in channel & proposal
- * 이준수 : Server/client model & final report
+ * 박두상 : GUI format in channel & final report
+ * 이준수 : Server/client model & proposal
  * Common : Analyzing and using open source code (drawing board)
 
 ### 9. Timeline
