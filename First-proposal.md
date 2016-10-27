@@ -7,20 +7,21 @@
  * 201533663 이준수 (junsoolee65@naver.com)<br>
 
 ### 3. Main Goal
- * To play exiting game with others,It is nice __killing time Game!__
+ * To play exiting game with others. It is nice game for __killing time!__
 
 ### 4. Brief description
- * One user has keyword and draws related picture. Others get the answer.
+ * Server provides a keyword. A drawer draws related picture. The others get the drawing information and guess what answer is.
 
 ### 5. Contents
- * User enter their information and then enter the channel
- * In channel, user can enter game room. Each game room can accept maximum 4 users.
- * One user draw keyword. Others can see drawing in real time and try to get correct answer.
+ * User enter their information and then enter into the channel
+ * In channel, users can enter game room. Each game room can accept maximum 4 users.
+ * In the game room, one user draws picture related to the keyword that server provided. 
+   Others can see drawing in real time and try to guess correct answer.
  * If answer is correct, drawing turn is changed by clockwise order.
- * In 5 turns, user who has many correct answers is a winner!
+ * In 5 turns, user who has many correct answers becomes a winner!
 
 ### 6. Key features
- * User can draw pictures and others can see in real time!<br>
+ * User can draw pictures and others can see in real time! (using open source)<br>
  * Also people can chat in channel or game room
 
 ### 7. Required technology
