@@ -14,7 +14,7 @@
 
 ### 5. Contents
  * User enter their information and then enter into the channel
- * In channel, users can enter game room. Each game room can accept maximum 4 users.
+ * In channel, users can enter game room. Each game room can accept maximum 4 users.<br>
  * In the game room, one user draws picture related to the keyword that server provided. 
    Others can see drawing in real time and try to guess correct answer.
  * If answer is correct, drawing turn is changed by clockwise order.
