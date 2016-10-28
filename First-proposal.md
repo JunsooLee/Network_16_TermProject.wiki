@@ -35,7 +35,6 @@
  * 박두상 : GUI format in channel & final report
  * 이준수 : Server/client model & proposal
  * Common : Analyzing and using open source code (drawing board)<br />
-            Study vector for free curve to implement open source code.<br />
 
 ### 9. Timeline
  * __10.11 ~ 10.28 :__ Meeting for designing ideas & find open source 
