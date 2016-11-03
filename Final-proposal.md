@@ -1,18 +1,24 @@
 1. Title
 
 Our title is "Drawer Druwa"
+
 2. Member Information
 
 201533639 김하연 (ha_eon0824@naver.com)
 201233307 박두상 (pesang72@gmail.com)
 201533663 이준수 (junsoolee65@naver.com)
+
 3. Main Goal
 
 To play exiting and educational game especially related to the major with others. It is nice game for killing time also an educational!
+
 4. Brief description
 
-Server provides a keyword related to the major(subject). A drawer draws a picture related to the keyworkd .
-The others get the drawing information real time, and guess what the answer is. The drawer changes in clockwise order.
+Server provides a keyword related to the major(subject).
+A drawer draws a picture related to the keyworkd.
+The others get the drawing information real time, and guess what the answer is.
+The drawer changes in clockwise order.
+
 5. Contents
 
 In the channel
@@ -28,23 +34,27 @@ In the game room (game rule)
 Hierarchical level
  - In the game, we have 8 levels which is related to the year and semester. Hierarchical 1-1, 1-2, 2-1, .... , 4-2 levels.
  - As the game is educational, it could be good for the users if the level is divided into semester.
+
 6. Key features
 
 User can draw pictures and others can see in real time! (using open source)
 Also people can chat in channel or game room
 Level is divided into hierarchical semester, so the users can check how they are well known about their major.
+
 7. Required technology
 
 Use Java Swing for GUI
 Making drawing board
 Multi-threading
 -Socket programming
+
 8. Roles of members
 
 김하연 : GUI format in game room & presentation
 박두상 : GUI format in channel & final report
 이준수 : Server/client model & proposal
 Common : Analyzing and using open source code (drawing board)
+
 9. Timeline
 
 10.11 ~ 10.28 : Meeting for designing ideas & find open source
