@@ -58,7 +58,7 @@ Required technology & tools
  1. Use Java Swing for GUI
  2. Making drawing board
  3. Multi-threading
- * Socket programming
+  * Socket programming
  4. Divide level into hierarchical semester
  5. Use query for access to database
 
