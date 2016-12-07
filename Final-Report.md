@@ -3,12 +3,12 @@ Our title is "**Drawer Druwa**"<br><br>
 ![](http://blogfiles.naver.net/MjAxNjEyMDdfNzAg/MDAxNDgxMTEzOTM2MTg4.ptjKOLrPsNymx3-z5oLucnmUQp1Qg8pMDnXWL_C5TQog.P7FtBVeAAeqhJ0kjHmhOWuvnmTJvs2i5x15WJ6i4Hq0g.PNG.junsoolee65/Drawer_Druwa_%ED%8E%B8%EC%A7%91%EB%90%A8-1.png)
 <br>
 ### 2. Member Information
->201533639 김하연 (ha_eon0824@naver.com)
->201233307 박두상 (pesang72@gmail.com)
+>201533639 김하연 (ha_eon0824@naver.com)<br>
+>201233307 박두상 (pesang72@gmail.com)<br>
 >201533663 이준수 (junsoolee65@naver.com)
 
 ### 3. Main Goal
->To play exiting and educational game especially related to the major with others.
+>To play exiting and educational game especially related to the major with others.<br>
 >It is nice game for killing time also an educational! Our topics are relation to software terms.
 
 ### 4. Brief description
