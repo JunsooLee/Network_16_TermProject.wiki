@@ -20,7 +20,7 @@ Our title is "**Drawer Druwa**"<br><br>
 <br>
 
 ### 5. Contents
- * ****Step 1
+ * ### Step 1
   * If user doesn't have account, press "join" to create account. User can select character and type ID & PW.
     Their ID , password, character are stored in database.<br>
     User enter ID and Password and press "Login". Then, check ID and password are identified with database.<br>
