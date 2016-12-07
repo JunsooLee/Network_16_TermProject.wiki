@@ -9,14 +9,14 @@ Our title is "**Drawer Druwa**"<br><br>
 
 ### Main Goal
 To play exiting and educational game especially related to the major with others.<br>
-It is nice game for killing time also an educational!<br>
-Our topics are relation to software terms. <br>
+It is nice game for killing time also an educational! Our topics are relation to software terms.<br>
 
 ### Brief description
-Server provides a keyword related to the major(subject).<br>
-A drawer draws a picture related to the keyword.<br>
-The others get the drawing information real time, and guess what the answer is.<br> 
-The drawer changes in clockwise order.<br>
+* Server provides a keyword related to the major(subject).
+* A drawer draws a picture related to the keyword.
+* The others get the drawing information real time, and guess what the answer is.
+* The drawer changes in clockwise order.
+<br>
 
 ### Contents
     In the channel
