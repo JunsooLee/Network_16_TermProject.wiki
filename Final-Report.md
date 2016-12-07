@@ -65,7 +65,7 @@ Required technology & tools
 
 Member information & Roles
 ----------
-### Member Information
+### Information
  * 201533639 김하연 (ha_eon0824@naver.com)<br>
  * 201233307 박두상 (pesang72@gmail.com)<br>
  * 201533663 이준수 (junsoolee65@naver.com)
