@@ -41,7 +41,8 @@ Contents
   * User presses "exit" button to exit game room and returns to waiting room.
 
 ### Key features
-  ## * REAL-TIME SERVICE
+  * __REAL-TIME SERVICE__
+   * Users can see others id who access game and drawings which examiner draws.
     Also people can chat in channel or game room
     Level is divided into hierarchical semester, so the users can check how they are well known about their major.
 
