@@ -1,5 +1,5 @@
 ### Title
-Our title is "**Drawer Druwa**"
+ Our title is "**Drawer Druwa**"
 
 ### 2. Member Information
     201533639 김하연 (ha_eon0824@naver.com)
