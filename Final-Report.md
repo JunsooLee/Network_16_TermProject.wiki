@@ -51,7 +51,7 @@ Contents
    * Our keywords are relation to IT terms so it helps study ourselves.
 
   * __USING DATABASE__
-   * User's data are stored in database. For example, ID, password, points, and also user's character(It stored as integer).
+   * User's data are stored in database. For example, ID, password, points, and also user's character(It is stored as integer).
 
 Required technology & tools
 ----------
@@ -60,6 +60,7 @@ Required technology & tools
     3. Multi-threading
        -Socket programming
     4. Divide level into hierarchical semester
+    5. Use query for access to database
 
 ### 2. Member Information
  * 201533639 김하연 (ha_eon0824@naver.com)<br>
@@ -73,7 +74,8 @@ Required technology & tools
     Common : Analyzing and using open source code (drawing board)
 
 ### Timeline
-    10.11 ~ 10.28 : Meeting for designing ideas & find open source
-    10.28 ~ 11.11 : Making GUI frame(In channel and in game room)
-    11.11 ~ 11.25 : Implementation(peer to peer service and client/server)
-    11.25 ~ 12.08 : Tests for all modules and make report & prepare 
+  * 10.11 ~ 10.28 : Meeting for designing ideas & find open source
+  * 10.28 ~ 11.11 : Making GUI frame for login, channel, game room and make or find images.<br>
+                    First TA Meetings.
+  * 11.11 ~ 11.25 : Implementation(peer to peer service and client/server)
+  * 11.25 ~ 12.08 : Tests for all modules and make report & prepare 
