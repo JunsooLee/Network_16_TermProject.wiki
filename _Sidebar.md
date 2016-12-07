@@ -1,2 +1,2 @@
 ### PROPOSAL
- * 
+ * First proposal
