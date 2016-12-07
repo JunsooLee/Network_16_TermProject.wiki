@@ -1,24 +1,25 @@
-### Title
+### 1. Title
 Our title is "**Drawer Druwa**"<br><br>
 ![](http://blogfiles.naver.net/MjAxNjEyMDdfNzAg/MDAxNDgxMTEzOTM2MTg4.ptjKOLrPsNymx3-z5oLucnmUQp1Qg8pMDnXWL_C5TQog.P7FtBVeAAeqhJ0kjHmhOWuvnmTJvs2i5x15WJ6i4Hq0g.PNG.junsoolee65/Drawer_Druwa_%ED%8E%B8%EC%A7%91%EB%90%A8-1.png)
 <br>
-### Member Information
+### 2. Member Information
 201533639 김하연 (ha_eon0824@naver.com)<br>
 201233307 박두상 (pesang72@gmail.com)<br>
 201533663 이준수 (junsoolee65@naver.com)<br>
 
-### Main Goal
-To play exiting and educational game especially related to the major with others.<br>
-It is nice game for killing time also an educational! Our topics are relation to software terms.<br>
+### 3. Main Goal
+>To play exiting and educational game especially related to the major with others.<br>
+>It is nice game for killing time also an educational! Our topics are relation to software terms.<br>
 
-### Brief description
+### 4. Brief description
 * Server provides a keyword related to the major(subject).
 * A drawer draws a picture related to the keyword.
 * The others get the drawing information real time, and guess what the answer is.
 * The drawer changes in clockwise order.
 <br>
 
-### Contents
+### 5. Contents
+    First.
     In the channel
      - Users enter their information and then enter into the channel.
      - In channel, users can communicate via chatting service, and also can enter into game room.
