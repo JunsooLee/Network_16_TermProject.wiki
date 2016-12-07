@@ -21,15 +21,16 @@ Our title is "**Drawer Druwa**"<br><br>
 
 ### 5. Contents
  * Step 1 : Login or create new account
-   * If user doesn't have account, press "join" to create account. User can select character and input ID & PW.
-   * Their ID , password, character are stored in database.
-   * User enters ID and Password and presses "Login". Then, check ID and password are identified with database.
- * Step 2
+  * If user doesn't have account, press "join" to create account. User can select character and input ID & PW.
+  * Their ID , password, character are stored in database.
+  * User enters ID and Password and presses "Login". Then, check ID and password are identified with database.
+ * Step 2 : Enter into waiting room and making game room
+  * If checking is OK, Client socket is connected to server and enter to waiting room! 
   * In waiting room, user's IDs which are entering in waiting room are seen at left in real time!<br>
     Each user can create or enter game room. Each game room can accept 4 users maximum.<br>
     A person who makes a game room is a host of room.<br>
     Also each room's state is stored in server if users create, enter, or leave game room.<br>
-    If checking is OK, Client socket is connected to server and enter to waiting room!
+   
  * Step 3
   * If game starts, first, host receive topic from server and can draw about topic. Others can see examiner's drawing in     
     real time and analogize the answer.<br>
