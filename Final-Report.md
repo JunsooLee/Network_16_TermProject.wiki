@@ -2,6 +2,7 @@
 Our title is "**Drawer Druwa**"<br><br>
 ![](http://blogfiles.naver.net/MjAxNjEyMDdfNzAg/MDAxNDgxMTEzOTM2MTg4.ptjKOLrPsNymx3-z5oLucnmUQp1Qg8pMDnXWL_C5TQog.P7FtBVeAAeqhJ0kjHmhOWuvnmTJvs2i5x15WJ6i4Hq0g.PNG.junsoolee65/Drawer_Druwa_%ED%8E%B8%EC%A7%91%EB%90%A8-1.png)
 <br>
+
 ### 2. Member Information
 >201533639 김하연 (ha_eon0824@naver.com)<br>
 >201233307 박두상 (pesang72@gmail.com)<br>
@@ -19,7 +20,8 @@ Our title is "**Drawer Druwa**"<br><br>
 <br>
 
 ### 5. Contents
-    First.
+ * Step 1
+  * If user doesn't have account, press "join" to create account. User can select character and type ID & PW.
     In the channel
      - Users enter their information and then enter into the channel.
      - In channel, users can communicate via chatting service, and also can enter into game room.
