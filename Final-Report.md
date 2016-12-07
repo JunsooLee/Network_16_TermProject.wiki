@@ -22,6 +22,10 @@ Our title is "**Drawer Druwa**"<br><br>
 ### 5. Contents
  * Step 1
   * If user doesn't have account, press "join" to create account. User can select character and type ID & PW.
+    Their ID , password, character are stored in database.<br>
+    User enter ID and Password and press "Login". Then, check ID and password are identified with database.<br>
+    If check is OK, Client socket is connected to server and enter to waiting room!.
+ * Step 2
     In the channel
      - Users enter their information and then enter into the channel.
      - In channel, users can communicate via chatting service, and also can enter into game room.
