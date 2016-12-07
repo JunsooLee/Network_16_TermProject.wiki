@@ -55,12 +55,12 @@ Contents
 
 Required technology & tools
 ----------
-    1. Use Java Swing for GUI
-    2. Making drawing board
-    3. Multi-threading
-       -Socket programming
-    4. Divide level into hierarchical semester
-    5. Use query for access to database
+ 1. Use Java Swing for GUI
+ 2. Making drawing board
+ 3. Multi-threading
+ * Socket programming
+ 4. Divide level into hierarchical semester
+ 5. Use query for access to database
 
 ### 2. Member Information
  * 201533639 김하연 (ha_eon0824@naver.com)<br>
