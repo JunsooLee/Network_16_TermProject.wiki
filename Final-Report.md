@@ -1,4 +1,4 @@
-### 1. Title
+### Title
     Our title is "**Drawer Druwa**"
 
 ### 2. Member Information
