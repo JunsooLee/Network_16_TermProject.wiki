@@ -74,8 +74,11 @@ Required technology & tools
     Common : Analyzing and using open source code (drawing board)
 
 ### Timeline
-  * 10.11 ~ 10.28 : Meeting for designing ideas & find open source
-  * 10.28 ~ 11.11 : Making GUI frame for login, channel, game room and make or find images.<br>
-                    First TA Meetings.
-  * 11.11 ~ 11.25 : Implementation(peer to peer service and client/server)
+  * 10.11 ~ 10.28 : 
+   * Meeting for designing ideas and find open source for drawing board.
+  * 10.28 ~ 11.11 : 
+   * Making GUI frame for login, channel, game room and make or find images to decorate.
+   * First TA Meeting.
+  * 11.11 ~ 11.25 : 
+   * Implementation
   * 11.25 ~ 12.08 : Tests for all modules and make report & prepare 
