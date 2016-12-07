@@ -23,6 +23,7 @@
   * If user doesn't have account, press "join" to create account. User can select character and input ID & PW.
   * Their ID , password, character are __stored in database.__
   * User enters ID and Password and presses "Login". Then, check ID and password are identified with database.
+
  * Step 2 : __Enter into waiting room and making game room__
   * If checking is OK, Client socket is connected to server and enter to waiting room! 
   * In waiting room, user's IDs which are entering in waiting room are seen __in real time!__
@@ -33,28 +34,17 @@
  * Step 3 : __Starting game, "Get The Correct Answer"__
   * If press the "Start" button, game starts.
   * first host is examiner, examiner receive topic from server and can draw about topic. Others can see examiner's drawing __in real time__ and analogize the answer.
+  * If users can't analogize answer not at all, users can press hint button to get hint once in a game.
   * When users except examiner get the correct answer or fixed time is out, other user becomes examiner. User who gets the 
     correct answer and examiner get the points. 
   * But if anyone can't solve, there's no points!
- * Step 4
-  *
-In the channel
-     - Users enter their information and then enter into the channel.
-     - In channel, users can communicate via chatting service, and also can enter into game room.
 
-    In the game room (game rule)
-     - Each game room can accept maximum 4 users.
-     - In the game room, one user draws picture related to the keyword that server provided.
-     - Others can see drawing in real time and try to guess what correct answer is.
-     - If the answer is correct, drawing turn is changed by clockwise order.
-     - # users x 3 games are provided.
-     - A user who has the most correct answers becomes a winner!
+ * Step 4 : __End of game and exit game room__
+  * Game should be continued for 5 matches. After 5th match, a user who gets the most point becomes __winner__.
+  * And Each user's points in game are stored, so if user's points exceed a fixed quantity, user's grade become higher.
+  * User presses "exit" button to exit game room and returns to waiting room.
 
-    Hierarchical level
-     - In the game, we have 8 levels which is related to the year and semester. Hierarchical 1-1, 1-2, 2-1, .... , 4-2 levels.
-     - As the game is educational, it could be good for the users if the level is divided into semester.
-
-### Key features
+### 6. Key features
     User can draw pictures and others can see in real time! (using open source)
     Also people can chat in channel or game room
     Level is divided into hierarchical semester, so the users can check how they are well known about their major.
