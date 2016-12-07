@@ -6,4 +6,4 @@
  * [Final Proposal](https://github.com/JunsooLee/Network_16_TermProject/wiki/Final-proposal)
 
 ### Report
- * [Final Report](https://github.com/JunsooLee/Network_16_TermProject/wiki/Final-report)
+ * [Final Report](https://github.com/JunsooLee/Network_16_TermProject/wiki/Final-Report)
