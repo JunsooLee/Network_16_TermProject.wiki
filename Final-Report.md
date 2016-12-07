@@ -43,10 +43,18 @@ Contents
 ### Key features
   * __REAL-TIME SERVICE__
    * Users can see others id who access game and drawings which examiner draws.
-    Also people can chat in channel or game room
-    Level is divided into hierarchical semester, so the users can check how they are well known about their major.
 
-### Required technology
+  * __CHATTING SERVICE__
+   * Users can chat in waiting room or game room. It makes game more exciting!
+
+  * __RELATION TO IT__
+   * Our keywords are relation to IT terms so it helps study ourselves.
+
+  * __USING DATABASE__
+   * User's data are stored in database. For example, ID, password, points, and also user's character(It stored as integer).
+
+Required technology & tools
+----------
     1. Use Java Swing for GUI
     2. Making drawing board
     3. Multi-threading
