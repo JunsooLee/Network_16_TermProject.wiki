@@ -15,6 +15,7 @@ Title : Drawer Druwa
 
 Contents
 ----------
+### Process for executing
  * Step 1 : __Login or create new account__
   * If user doesn't have account, press "join" to create account. User can select character and input ID & PW.
   * Their ID , password, character are __stored in database.__
@@ -62,18 +63,21 @@ Required technology & tools
  4. Divide level into hierarchical semester
  5. Use query for access to database
 
-### 2. Member Information
+Member information & Roles
+----------
+### Member Information
  * 201533639 김하연 (ha_eon0824@naver.com)<br>
  * 201233307 박두상 (pesang72@gmail.com)<br>
  * 201533663 이준수 (junsoolee65@naver.com)
 
-### Roles of members
-    김하연 : GUI format in game room & presentation
-    박두상 : GUI format in channel & final report
-    이준수 : Server/client model & proposal
-    Common : Analyzing and using open source code (drawing board)
+### Roles 
+ * 김하연 : GUI format in game room & presentation
+ * 박두상 : GUI format in channel & final report
+ * 이준수 : Server/client model & proposal
+ * Common : Analyzing and using open source code (drawing board)
 
-### Timeline
+Timeline
+----------
   * 10.11 ~ 10.28 : 
    * Meeting for designing ideas and find open source for drawing board.
   * 10.28 ~ 11.11 : 
@@ -81,4 +85,10 @@ Required technology & tools
    * First TA Meeting.
   * 11.11 ~ 11.25 : 
    * Implementation
-  * 11.25 ~ 12.08 : Tests for all modules and make report & prepare 
+    * Making user's information into database
+    * Making TCP connection(using socket client to server)
+    * Making Game rules
+  * 11.25 ~ 12.08 : 
+   * Tests for all modules and fix errors
+   * Making final reports and visual aids for presentation
+   * Preparing presentation
