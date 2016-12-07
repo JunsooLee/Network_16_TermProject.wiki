@@ -1,20 +1,23 @@
 ### Title
  Our title is "**Drawer Druwa**"
 
-### 2. Member Information
+### Member Information
     201533639 김하연 (ha_eon0824@naver.com)
     201233307 박두상 (pesang72@gmail.com)
     201533663 이준수 (junsoolee65@naver.com)
 
-### 3. Main Goal
+### Main Goal
     To play exiting and educational game especially related to the major with others.
     It is nice game for killing time also an educational!
+    Our topics are relation to software terms. 
 
-### 4. Brief description
-    Server provides a keyword related to the major(subject). A drawer draws a picture related to the keyword.
-    The others get the drawing information real time, and guess what the answer is. The drawer changes in clockwise order.
+### Brief description
+    Server provides a keyword related to the major(subject). 
+    A drawer draws a picture related to the keyword.
+    The others get the drawing information real time, and guess what the answer is. 
+    The drawer changes in clockwise order.
 
-### 5. Contents
+### Contents
     In the channel
      - Users enter their information and then enter into the channel.
      - In channel, users can communicate via chatting service, and also can enter into game room.
@@ -31,25 +34,25 @@
      - In the game, we have 8 levels which is related to the year and semester. Hierarchical 1-1, 1-2, 2-1, .... , 4-2 levels.
      - As the game is educational, it could be good for the users if the level is divided into semester.
 
-### 6. Key features
+### Key features
     User can draw pictures and others can see in real time! (using open source)
     Also people can chat in channel or game room
     Level is divided into hierarchical semester, so the users can check how they are well known about their major.
 
-### 7. Required technology
+### Required technology
     1. Use Java Swing for GUI
     2. Making drawing board
     3. Multi-threading
        -Socket programming
     4. Divide level into hierarchical semester
 
-### 8. Roles of members
+### Roles of members
     김하연 : GUI format in game room & presentation
     박두상 : GUI format in channel & final report
     이준수 : Server/client model & proposal
     Common : Analyzing and using open source code (drawing board)
 
-### 9. Timeline
+### Timeline
     10.11 ~ 10.28 : Meeting for designing ideas & find open source
     10.28 ~ 11.11 : Making GUI frame(In channel and in game room)
     11.11 ~ 11.25 : Implementation(peer to peer service and client/server)
