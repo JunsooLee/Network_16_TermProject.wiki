@@ -32,10 +32,11 @@ Our title is "**Drawer Druwa**"<br><br>
   * Also each room's state is __stored in server__ if users create, enter, or leave game room.
    
  * Step 3 : __Starting game, "Get The Correct Answer"__
-  * If game starts, first, host receive topic from server and can draw about topic. Others can see examiner's drawing in     
-    real time and analogize the answer.<br>
-    When users except examiner get the correct answer or fixed time is out, other user becomes examiner. User who gets the 
-    correct answer and examiner get the points. But if anyone can't solve, there's no points!
+  * If press the "Start" button, game starts.
+  * first host is examiner, examiner receive topic from server and can draw about topic. Others can see examiner's drawing __in real time__ and analogize the answer.
+  * When users except examiner get the correct answer or fixed time is out, other user becomes examiner. User who gets the 
+    correct answer and examiner get the points. 
+  * But if anyone can't solve, there's no points!
  * Step 4
   *
 In the channel
