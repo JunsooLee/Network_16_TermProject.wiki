@@ -4,12 +4,7 @@ Title
 ![](http://postfiles12.naver.net/MjAxNjEyMDhfNjcg/MDAxNDgxMTM1NTM1NjM1.T6EAA-x4_vFPmkhN8-cQrcHIWwjsyssXwvaQrzFPXNEg.uZvucFvuMx8W42SUb7heJpE71bJfEmnZ2WQS_68W7Igg.PNG.junsoolee65/EEE.png?type=w3)
 <br>
 
-### 2. Member Information
- * 201533639 김하연 (ha_eon0824@naver.com)<br>
- * 201233307 박두상 (pesang72@gmail.com)<br>
- * 201533663 이준수 (junsoolee65@naver.com)
-
-### 3. Main Goal
+### Main Goal
  * To play exiting and educational game especially related to the major with others.<br>
    It is nice game for killing time also an educational! Our topics are relation to software terms.
 
