@@ -7,13 +7,14 @@ Title : Drawer Druwa
  * To play exiting and educational game especially related to the major with others.<br>
    It is nice game for killing time also an educational! Our topics are relation to software terms.
 
-### 4. Brief description
+### Brief description
  * Server provides a keyword related to the major(subject).
  * A drawer draws a picture related to the keyword.
  * The others get the drawing information real time, and guess what the answer is.
  * The drawer changes in clockwise order.
 
-### 5. Contents
+Contents
+----------
  * Step 1 : __Login or create new account__
   * If user doesn't have account, press "join" to create account. User can select character and input ID & PW.
   * Their ID , password, character are __stored in database.__
@@ -50,6 +51,11 @@ Title : Drawer Druwa
     3. Multi-threading
        -Socket programming
     4. Divide level into hierarchical semester
+
+### 2. Member Information
+ * 201533639 김하연 (ha_eon0824@naver.com)<br>
+ * 201233307 박두상 (pesang72@gmail.com)<br>
+ * 201533663 이준수 (junsoolee65@naver.com)
 
 ### Roles of members
     김하연 : GUI format in game room & presentation
