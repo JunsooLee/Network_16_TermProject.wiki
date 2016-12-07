@@ -26,7 +26,9 @@ Our title is "**Drawer Druwa**"<br><br>
     User enter ID and Password and press "Login". Then, check ID and password are identified with database.<br>
     If check is OK, Client socket is connected to server and enter to waiting room!.
  * Step 2
-    In the channel
+  * In waiting room, user's IDs who are entering in waiting room are seen at left in real time!<br>
+    Each user can create or enter game room. Each game room can accept 4 users maximum.<br>
+In the channel
      - Users enter their information and then enter into the channel.
      - In channel, users can communicate via chatting service, and also can enter into game room.
 
