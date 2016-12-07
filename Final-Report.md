@@ -21,9 +21,9 @@ Our title is "**Drawer Druwa**"<br><br>
 
 ### 5. Contents
  * Step 1 : Login or create new account
-  * If user doesn't have account, press "join" to create account. User can select character and input ID & PW.
-  * Their ID , password, character are stored in database.
-  * User enters ID and Password and presses "Login". Then, check ID and password are identified with database.
+   * If user doesn't have account, press "join" to create account. User can select character and input ID & PW.
+   * Their ID , password, character are stored in database.
+   * User enters ID and Password and presses "Login". Then, check ID and password are identified with database.
  * Step 2
   * In waiting room, user's IDs which are entering in waiting room are seen at left in real time!<br>
     Each user can create or enter game room. Each game room can accept 4 users maximum.<br>
