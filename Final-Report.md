@@ -40,8 +40,8 @@ Contents
   * And Each user's points in game are stored, so if user's points exceed a fixed quantity, user's grade become higher.
   * User presses "exit" button to exit game room and returns to waiting room.
 
-### 6. Key features
-    User can draw pictures and others can see in real time! (using open source)
+### Key features
+  ## * REAL-TIME SERVICE
     Also people can chat in channel or game room
     Level is divided into hierarchical semester, so the users can check how they are well known about their major.
 
