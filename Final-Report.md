@@ -22,7 +22,7 @@ Our title is "**Drawer Druwa**"<br><br>
 ### 5. Contents
  * Step 1 : __Login or create new account__
   * If user doesn't have account, press "join" to create account. User can select character and input ID & PW.
-  * Their ID , password, character are stored in database.
+  * Their ID , password, character are __stored in database.__
   * User enters ID and Password and presses "Login". Then, check ID and password are identified with database.
  * Step 2 : __Enter into waiting room and making game room__
   * If checking is OK, Client socket is connected to server and enter to waiting room! 
@@ -31,7 +31,7 @@ Our title is "**Drawer Druwa**"<br><br>
   * A person who makes a game room is a host of room.
   * Also each room's state is __stored in server__ if users create, enter, or leave game room.
    
- * Step 3
+ * Step 3 : __Starting game, "Get The Correct Answer"__
   * If game starts, first, host receive topic from server and can draw about topic. Others can see examiner's drawing in     
     real time and analogize the answer.<br>
     When users except examiner get the correct answer or fixed time is out, other user becomes examiner. User who gets the 
