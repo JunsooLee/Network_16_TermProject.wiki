@@ -89,6 +89,7 @@ Timeline
     * Making TCP connection(using socket client to server)
     * Making Game rules
   * 11.25 ~ 12.08 : 
+   * Second TA Meeting.
    * Tests for all modules and fix errors
    * Making final reports and visual aids for presentation
    * Preparing presentation
