@@ -4,52 +4,52 @@ Title : Drawer Druwa
 <br>
 
 ### Main Goal
- * To play exiting and educational game especially related to the major with others.<br>
-   It is nice game for killing time also an educational! Our topics are relation to software terms.
+ * To play exciting and educational game especially related to the major with others.<br>
+   It is nice game for killing time also education! Our topics are relation to software terms.
 
 ### Brief description
  * Server provides a keyword related to the major(subject).
  * A drawer draws a picture related to the keyword.
- * The others get the drawing information real time, and guess what the answer is.
+ * The others get the drawing information in real time, and guess what the answer is.
  * The drawer changes in clockwise order.
 
 Contents
 ----------
 ### Process for executing
  * Step 1 : __Login or create new account__
-  * If user doesn't have account, press "join" to create account. User can select character and input ID & PW.
-  * Their ID , password, character are __stored in database.__
-  * User enters ID and Password and presses "Login". Then, check ID and password are identified with database.
+  * If user doesn't have account, press "join" to create an account. User can select character and input ID & PW.
+  * Their ID , password and character are __stored in database.__
+  * User enters ID and Password and presses "Login". Then, check if ID and password are identified within database.
 
  * Step 2 : __Enter into waiting room and making game room__
   * If checking is OK, Client socket is connected to server and enter to waiting room! 
-  * In waiting room, user's IDs which are entering in waiting room are seen __in real time!__
+  * In waiting room, user's IDs entered in waiting room are seen __in real time!__
   * Each user can create or enter game room. Each game room can accept __4 users maximum.__
-  * A person who makes a game room is a host of room.
+  * A person who makes a game room is a host of the room.
   * Also each room's state is __stored in server__ if users create, enter, or leave game room.
    
  * Step 3 : __Starting game, "Get The Correct Answer"__
-  * If press the "Start" button, game starts.
-  * first host is examiner, examiner receive topic from server and can draw about topic. Others can see examiner's drawing __in real time__ and analogize the answer.
-  * If users can't analogize answer not at all, users can press hint button to get hint once in a game.
+  * If a user presses "Start" button, game starts.
+  * First host is examiner, examiner receives topic from server and can draw related to the topic. Others can see examiner's drawing __in real time__ and analogize the answer.
+  * If users can't analogize answer at all, users can press "HINT" button to get hint once in a game.
   * When users except examiner get the correct answer or fixed time is out, other user becomes examiner. User who gets the 
-    correct answer and examiner get the points. 
+    correct answer and the examiner get points. 
   * But if anyone can't solve, there's no points!
 
  * Step 4 : __End of game and exit game room__
-  * Game should be continued for 5 matches. After 5th match, a user who gets the most point becomes __winner__.
-  * And Each user's points in game are stored, so if user's points exceed a fixed quantity, user's grade become higher.
+  * Game should be continued for 5 matches. After 5th matches, a user who gets the most points becomes __winner__.
+  * And Each user's points in the game room are stored, so if user's points exceed a fixed quantity, user's grade becomes higher.
   * User presses "exit" button to exit game room and returns to waiting room.
 
 ### Key features
   * __REAL-TIME SERVICE__
-   * Users can see others id who access game and drawings which examiner draws.
+   * Users can see others id who access game and drawings of each examiners drawings.
 
   * __CHATTING SERVICE__
-   * Users can chat in waiting room or game room. It makes game more exciting!
+   * Users can chat in waiting room or in game room. It makes game more exciting and communicational!
 
   * __RELATION TO IT__
-   * Our keywords are relation to IT terms so it helps study ourselves.
+   * Our keywords are related to IT terms so it helps study ourselves.
 
   * __USING DATABASE__
    * User's data are stored in database. For example, ID, password, points, and also user's character(It is stored as integer).
@@ -71,10 +71,10 @@ Member information & Roles
  * 201533663 이준수 (junsoolee65@naver.com)
 
 ### Roles 
- * 김하연 : GUI format in game room & presentation
+ * 김하연 : GUI format in game room & proposal presentation
  * 박두상 : GUI format in channel & final report
- * 이준수 : Server/client model & proposal
- * Common : Analyzing and using open source code (drawing board)
+ * 이준수 : Server/client model & proposals
+ * Common : Analyzing and using open source code (drawing board) & overall implementaion
 
 Timeline
 ----------
