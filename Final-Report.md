@@ -1,6 +1,6 @@
 Title : Drawer Druwa
 =============
-![](http://postfiles12.naver.net/MjAxNjEyMDhfNjcg/MDAxNDgxMTM1NTM1NjM1.T6EAA-x4_vFPmkhN8-cQrcHIWwjsyssXwvaQrzFPXNEg.uZvucFvuMx8W42SUb7heJpE71bJfEmnZ2WQS_68W7Igg.PNG.junsoolee65/EEE.png?type=w3 =100x100)
+![](http://postfiles12.naver.net/MjAxNjEyMDhfNjcg/MDAxNDgxMTM1NTM1NjM1.T6EAA-x4_vFPmkhN8-cQrcHIWwjsyssXwvaQrzFPXNEg.uZvucFvuMx8W42SUb7heJpE71bJfEmnZ2WQS_68W7Igg.PNG.junsoolee65/EEE.png?type=w3)
 <br>
 
 ### Main Goal
@@ -44,10 +44,10 @@ Contents
 ### Key features
   * __REAL-TIME SERVICE__
    * Users can see others id who access game and drawings of each examiners drawings.
-
+   
   * __CHATTING SERVICE__
    * Users can chat in waiting room or in game room. It makes game more exciting and communicational!
-
+     
   * __RELATION TO IT__
    * Our keywords are related to IT terms so it helps study ourselves.
 
