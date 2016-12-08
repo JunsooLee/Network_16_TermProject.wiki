@@ -46,7 +46,10 @@ Contents
    * Users can see others id who access game and drawings of each examiners drawings.
    
   * __CHATTING SERVICE__
-   * Users can chat in waiting room or in game room. It makes game more exciting and communicational!
+   * Users can chat in waiting room or in game room. It makes game more exciting and communicational!<br>
+    ![](http://postfiles13.naver.net/MjAxNjEyMDhfMTY2/MDAxNDgxMTk4OTYwNjE4.qHJkDSPPxUDiw5ghEDiiOkDVgpFCGzDsAR0uDRMjPjYg.WK9gqkvOgrGTzW3Rnoolhs2Bgu-5FmzJ2gR_SYLersIg.PNG.junsoolee65/wiki2.PNG?type=w3)
+    ![](http://postfiles3.naver.net/MjAxNjEyMDhfMTkz/MDAxNDgxMTk4OTYxMjA0.IEvsc1CzoLO0UgJ73MxUh4psu-2s3U_32QMlJDEs8f4g.ca8o3eREDj1EwCIWin05E_sVV236YL7YniydLYBy1zkg.PNG.junsoolee65/wiki3.PNG?type=w3)
+    
      
   * __RELATION TO IT__
    * Our keywords are related to IT terms so it helps study ourselves.
