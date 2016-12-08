@@ -52,7 +52,7 @@ Contents
    * Our keywords are related to IT terms so it helps study ourselves.
 
   * __USING DATABASE__
-   * User's data are stored in database. For example, ID, password, points, and also user's character(It is stored as integer).
+   * User's data are stored in database. For example, ID, password, points, and also user's character(It is stored as integer).<br>
     ![](http://postfiles7.naver.net/MjAxNjEyMDhfNjEg/MDAxNDgxMTk4Njc0MjEx.Jj1Lg3woIdEozFyeH2QpesmhA-kywQln0PzwN7rE2kUg.bGYiitDg_YV5WwmZ0D3KDsr93pNgD8B5EVoUnWgwqgIg.PNG.junsoolee65/wiki1.PNG?type=w3)
 
 Required technology & tools
