@@ -1,6 +1,6 @@
 Title : Drawer Druwa
 =============
-![](http://postfiles12.naver.net/MjAxNjEyMDhfNjcg/MDAxNDgxMTM1NTM1NjM1.T6EAA-x4_vFPmkhN8-cQrcHIWwjsyssXwvaQrzFPXNEg.uZvucFvuMx8W42SUb7heJpE71bJfEmnZ2WQS_68W7Igg.PNG.junsoolee65/EEE.png?type=w3)
+![](http://postfiles12.naver.net/MjAxNjEyMDhfNjcg/MDAxNDgxMTM1NTM1NjM1.T6EAA-x4_vFPmkhN8-cQrcHIWwjsyssXwvaQrzFPXNEg.uZvucFvuMx8W42SUb7heJpE71bJfEmnZ2WQS_68W7Igg.PNG.junsoolee65/EEE.png?type=w3 = 250px)
 <br>
 
 ### Main Goal
@@ -71,7 +71,8 @@ Member information & Roles
  * 201533663 이준수 (junsoolee65@naver.com)
 
 ### Roles 
- * 김하연 : Make GUI format in game room and result class and overall design & Implement GameroomUI and hint for the game & Proposal presentation
+ * 김하연 : Make GUI format in game room and result class and overall design & Implement GameroomUI and hint for the game &     
+           Proposal presentation
  * 박두상 : Find open source for drawing pad and implement the open source to our game & Making channelclass and Implement game executation & Final presentation
  * 이준수 : Making login frame for all users to log in to the game & Connect database to store data and load the stored data to the game channel & Manage Wiki page
  * Common : Analyzing and using open source code (drawing board) & overall implementaion
