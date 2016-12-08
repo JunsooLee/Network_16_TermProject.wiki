@@ -71,9 +71,9 @@ Member information & Roles
  * 201533663 이준수 (junsoolee65@naver.com)
 
 ### Roles 
- * 김하연 : GUI format in game room & proposal presentation
- * 박두상 : GUI format in channel & final report
- * 이준수 : Server/client model & proposals
+ * 김하연 : Make GUI format in game room and result class and overall design & Implement GameroomUI and hint for the game & Proposal presentation
+ * 박두상 : Find open source for drawing pad and implement the open source to our game & Making channelclass and Implement game executation & Final presentation
+ * 이준수 : Making login frame for all users to log in to the game & Connect database to store data and load the stored data to the game channel & Manage Wiki page
  * Common : Analyzing and using open source code (drawing board) & overall implementaion
 
 Timeline
